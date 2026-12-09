@@ -7,6 +7,7 @@ draft = false
 <img src="/images/thinkpad-3.jpg" alt="ThinkPad Open" height="725" style="width: 725px;">
 
 Primary homelab machine; used for self-hosting, administration practice, and infrastructure experimentation.
+Everything in the homelab (as represented in the topology at the bottom) is inside of a tailnet, with OPNsense as an exit node for all nodes (except for Debian).
 
 ## Hardware
 
@@ -18,7 +19,7 @@ Primary homelab machine; used for self-hosting, administration practice, and inf
 
 ## Services Hosted
 
-<img src="/images/swappy-20260711-230632.png" alt="Dashy Showcase">
+<img src="/images/swappy-20261209-103450.png" alt="Dashy Showcase">
 
 > Picture of my Dashy website
 
@@ -29,31 +30,19 @@ Primary homelab machine; used for self-hosting, administration practice, and inf
 - Nginx Proxy Manager (NPM)
 - Uptime Kuma
 - Dozzle
-- Prometheus, Grafana, Loki
 - Gitea
-- Vaultwarden
-- Peppermint
-- RustDesk
-- Diun
-- FileBrowser
-
-### Systemd / Misc.
-
-- Tailscale
-- Cockpit
-- UFW
-- smartd
-- sshd
-- libvirt (KVM + QEMU)
+- FileGator
 
 ### Virtual Machines
 
-- Windows 11
-- Windows Server 2022
+- OPNsense
+- Rocky Linux 10
+- GNS3
+- Debian
 
 ## Diagram
 
-<img src="/images/homelab.png" alt="Homelab Topology Diagram">
+<img src="/images/topology.svg" alt="Homelab Topology Diagram">
 
 ## Related Repositories
 
