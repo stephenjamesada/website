@@ -25,9 +25,8 @@
 
 
 <meta name="twitter:title" content="Homelab"/>
-<meta name="twitter:description" content=" Primary homelab machine; used for self-hosting, administration practice, and infrastructure experimentation.
-Hardware Machine: Lenovo ThinkPad T560 OS: Ubuntu Server (Noble Numbat; 24.04.4 LTS) CPU: Intel Core i5-6200U RAM: Kingston 16GB DDR3 Storage: Intel DC S3700-Series 1TB Enterprise SATA SSD Services Hosted Picture of my Dashy website
-Docker Dashy Portainer Nginx Proxy Manager (NPM) Uptime Kuma Dozzle Prometheus, Grafana, Loki Gitea Vaultwarden Peppermint RustDesk Diun FileBrowser Systemd / Misc. Tailscale Cockpit UFW smartd sshd libvirt (KVM &#43; QEMU) Virtual Machines Windows 11 Windows Server 2022 Diagram Related Repositories Homelab Infrastructure Homelab Notes "/>
+<meta name="twitter:description" content="Primary homelab machine; used for self-hosting, administration practice, and infrastructure experimentation. Everything in the homelab (as represented in the topology at the bottom) is inside of a tailnet, with OPNsense as an exit node for all nodes (except for Debian).
+Hardware Machine: Lenovo ThinkPad T560 OS: Ubuntu Server (Noble Numbat; 24.04.4 LTS) CPU: Intel Core i5-6200U RAM: Kingston 16GB DDR3 Storage: Intel DC S3700-Series 1TB Enterprise SATA SSD Services Hosted Picture of my Dashy website"/>
 
   
 
@@ -72,7 +71,8 @@ Docker Dashy Portainer Nginx Proxy Manager (NPM) Uptime Kuma Dozzle Prometheus, 
         
 <h1>Homelab</h1>
 <img src="/images/thinkpad-3.jpg" alt="ThinkPad Open" height="725" style="width: 725px;">
-<p>Primary homelab machine; used for self-hosting, administration practice, and infrastructure experimentation.</p>
+<p>Primary homelab machine; used for self-hosting, administration practice, and infrastructure experimentation.
+Everything in the homelab (as represented in the topology at the bottom) is inside of a tailnet, with OPNsense as an exit node for all nodes (except for Debian).</p>
 <h2 id="hardware">Hardware</h2> <ul>
 <li><strong>Machine</strong>: Lenovo ThinkPad T560</li>
 <li><strong>OS</strong>: Ubuntu Server (Noble Numbat; 24.04.4 LTS)</li>
@@ -80,7 +80,7 @@ Docker Dashy Portainer Nginx Proxy Manager (NPM) Uptime Kuma Dozzle Prometheus, 
 <li><strong>RAM</strong>: Kingston 16GB DDR3</li>
 <li><strong>Storage</strong>: Intel DC S3700-Series 1TB Enterprise SATA SSD</li>
 </ul>
-<h2 id="services-hosted">Services Hosted</h2> <img src="/images/swappy-20260711-230632.png" alt="Dashy Showcase">
+<h2 id="services-hosted">Services Hosted</h2> <img src="/images/swappy-20261209-103450.png" alt="Dashy Showcase">
 <blockquote>
 <p>Picture of my Dashy website</p>
 </blockquote>
@@ -90,27 +90,16 @@ Docker Dashy Portainer Nginx Proxy Manager (NPM) Uptime Kuma Dozzle Prometheus, 
 <li>Nginx Proxy Manager (NPM)</li>
 <li>Uptime Kuma</li>
 <li>Dozzle</li>
-<li>Prometheus, Grafana, Loki</li>
 <li>Gitea</li>
-<li>Vaultwarden</li>
-<li>Peppermint</li>
-<li>RustDesk</li>
-<li>Diun</li>
-<li>FileBrowser</li>
-</ul>
-<h3 id="systemd--misc">Systemd / Misc.</h3> <ul>
-<li>Tailscale</li>
-<li>Cockpit</li>
-<li>UFW</li>
-<li>smartd</li>
-<li>sshd</li>
-<li>libvirt (KVM + QEMU)</li>
+<li>FileGator</li>
 </ul>
 <h3 id="virtual-machines">Virtual Machines</h3> <ul>
-<li>Windows 11</li>
-<li>Windows Server 2022</li>
+<li>OPNsense</li>
+<li>Rocky Linux 10</li>
+<li>GNS3</li>
+<li>Debian</li>
 </ul>
-<h2 id="diagram">Diagram</h2> <img src="/images/homelab.png" alt="Homelab Topology Diagram">
+<h2 id="diagram">Diagram</h2> <img src="/images/topology.svg" alt="Homelab Topology Diagram">
 <h2 id="related-repositories">Related Repositories</h2> <ul>
 <li><a href="https://github.com/stephenjamesada/homelab-infrastructure" target="_blank" rel="noopener">Homelab Infrastructure</a> </li>
 <li><a href="https://github.com/stephenjamesada/homelab-notes" target="_blank" rel="noopener">Homelab Notes</a> </li>

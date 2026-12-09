@@ -13,14 +13,14 @@
       <link>http://localhost:1313/homelab/</link>
       <pubDate>Wed, 10 Jun 2026 08:47:12 -0500</pubDate>
       <guid>http://localhost:1313/homelab/</guid>
-      <description> Primary homelab machine; used for self-hosting, administration practice, and infrastructure experimentation.&#xA;Hardware Machine: Lenovo ThinkPad T560 OS: Ubuntu Server (Noble Numbat; 24.04.4 LTS) CPU: Intel Core i5-6200U RAM: Kingston 16GB DDR3 Storage: Intel DC S3700-Series 1TB Enterprise SATA SSD Services Hosted Docker Dashy Portainer Nginx Proxy Manager (NPM) Uptime Kuma Dozzle Prometheus, Grafana, Loki Gitea Vaultwarden Peppermint RustDesk Diun FileBrowser Systemd / Misc. Tailscale Cockpit UFW smartd sshd libvirt (KVM + QEMU) Virtual Machines Windows 11 Windows Server 2022 Diagram Related Repositories Homelab Infrastructure Homelab Notes </description>
+      <description>Primary homelab machine; used for self-hosting, administration practice, and infrastructure experimentation. Everything in the homelab (as represented in the topology at the bottom) is inside of a tailnet, with OPNsense as an exit node for all nodes (except for Debian).&#xA;Hardware Machine: Lenovo ThinkPad T560 OS: Ubuntu Server (Noble Numbat; 24.04.4 LTS) CPU: Intel Core i5-6200U RAM: Kingston 16GB DDR3 Storage: Intel DC S3700-Series 1TB Enterprise SATA SSD Services Hosted Picture of my Dashy website</description>
     </item>
     <item>
-      <title>Projects</title>
+      <title>Important Projects</title>
       <link>http://localhost:1313/projects/</link>
       <pubDate>Wed, 10 Jun 2026 08:46:58 -0500</pubDate>
       <guid>http://localhost:1313/projects/</guid>
-      <description>This page is a personal collection of my deployment, Linux management, and infrastructure projects.&#xA;Click one to open the GitHub repository.&#xA;Homelab Infrastructure ThinkPad server IaC + infrastructure automation&#xA;Dotfiles Main computer configuration files for the Fish shell, the Sway window manager, Vim, and other applications; mostly command-line tools.&#xA;Scripts Bash automation scripts for system maintenance, productivity, networking, and the homelab.&#xA;Notable Scripts pomo.sh Simple notification-based pomodoro timer.&#xA;netdia.sh Network diagnostic script that tests a host and port for DNS resolution, reachability, route, and if that port is open or closed.</description>
+      <description>This page is a personal collection of my deployment, Linux management, and infrastructure projects. I have projects other than what is listed, but these are what I thought were best to showcase on the site.&#xA;Click on a bullet to open the GitHub repository.&#xA;Homelab Infrastructure This is my homelab&amp;rsquo;s infrastructure repository. Contents include Ansible playbooks; Libvirt configuration XMLs for domains, networks, and storage pools; Docker compose files and configuration files for those services</description>
     </item>
   </channel>
 </rss>
